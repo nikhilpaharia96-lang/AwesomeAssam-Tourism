@@ -2,7 +2,7 @@ const PLACES = [
   { name: "Manas National Park", image: "manas.png", text: "Forests and grasslands at the foothills of the Himalayas, a UNESCO World Heritage Site." },
   { name: "Majuli", image: "majuli.png", text: "A river island in the Brahmaputra, known for its Vaishnavite satras and mask making." },
   { name: "Kamakhya Temple", image: "kamakhya.png", text: "A revered Shakti shrine on Nilachal Hill in Guwahati." },
-  { name: "Kaziranga National Park", image: "", text: "A UNESCO World Heritage Site and home of the one-horned rhinoceros." },
+  { name: "Kaziranga National Park", image: "kaziranga.png", text: "A UNESCO World Heritage Site and home of the one-horned rhinoceros." },
 ];
 
 export default function AssamDestinations() {
