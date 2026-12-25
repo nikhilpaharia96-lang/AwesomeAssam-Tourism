@@ -1,4 +1,12 @@
+import pages from "@/content/pages.json";
+
 const BASE = "https://assamtourism.gov.in/";
+
+// Uses the copied page once it exists, otherwise the old site.
+const href = (page: string) => {
+  const slug = page.replace(/\.(php|html)$/, "").toLowerCase();
+  return slug in pages ? `/${slug}` : BASE + page;
+};
 
 const GROUPS = [
   {
@@ -41,7 +49,7 @@ export default function AwesomeAssam() {
               <ul className="mt-5 flex flex-wrap gap-2">
                 {g.links.map(([label, page]) => (
                   <li key={page}>
-                    <a href={BASE + page} target="_blank" rel="noopener noreferrer" className="inline-block rounded-full border border-border-subtle px-4 py-2 text-sm hover:bg-accent-green">
+                    <a href={href(page)} className="inline-block rounded-full border border-border-subtle px-4 py-2 text-sm hover:bg-accent-green">
                       {label}
                     </a>
                   </li>
