@@ -104,7 +104,7 @@ export default function Hero() {
             className="mb-4 flex items-center gap-2 rounded-full bg-white/90 px-4 py-2 text-xs font-medium text-text-primary shadow-floating md:mb-6 md:text-sm"
           >
             <span className="text-accent-green">✦</span>
-            Travel More, Worry Less
+            #AwesomeAssam
           </div>
 
           <h1

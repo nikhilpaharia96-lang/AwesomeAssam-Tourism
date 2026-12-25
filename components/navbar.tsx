@@ -5,13 +5,13 @@ import { gsap } from "@/lib/gsap-config";
 import MagneticButton from "@/components/ui/magnetic-button";
 import { useToast } from "@/components/ui/toast";
 
-const NAV_LINKS = ["Home", "About Us", "Services", "Pricing", "Contact Us"];
+const NAV_LINKS = ["Home", "About Us", "Services", "Explore Assam", "Contact Us"];
 
 const NAV_SECTIONS: Record<string, string> = {
   Home: "top",
   "About Us": "why-choose",
   Services: "explore-escape",
-  Pricing: "popular-spots",
+  "Explore Assam": "awesome-assam",
   "Contact Us": "footer",
 };
 
