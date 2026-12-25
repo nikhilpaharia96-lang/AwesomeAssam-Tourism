@@ -41,14 +41,14 @@ export default function Preloader({
             transition={{ duration: 0.6, ease: "easeInOut" }}
             className="fixed inset-0 z-[9999] flex items-center justify-center bg-bg-dark"
           >
-            <motion.p
+            <motion.div
               initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, ease: "easeOut" }}
-              className="px-6 text-center font-display text-3xl font-bold text-white md:text-5xl"
+              className="rounded-3xl bg-white p-8"
             >
-              AwesomeAssam Tourism
-            </motion.p>
+              <img src="/assam-tourism-logo.png" alt="AwesomeAssam Tourism" className="h-40 w-auto md:h-52" />
+            </motion.div>
           </motion.div>
         )}
       </AnimatePresence>

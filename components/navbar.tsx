@@ -111,20 +111,7 @@ export default function Navbar() {
         className="flex items-center gap-2 focus:outline-none"
         aria-label="Go to top"
       >
-        <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
-          <path
-            d="M21 12L3 4l3.5 8L3 20l18-8z"
-            fill={iconColor}
-            stroke={iconColor}
-            strokeWidth="1"
-            strokeLinejoin="round"
-          />
-        </svg>
-        <span
-          className={`font-display text-xl font-bold tracking-tight transition-colors duration-300 ${textColor}`}
-        >
-          AwesomeAssam Tourism
-        </span>
+        <img src="/assam-tourism-logo.png" alt="AwesomeAssam Tourism" className="h-12 w-auto md:h-14" />
       </button>
 
       {/* Desktop nav links */}

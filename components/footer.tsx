@@ -121,16 +121,7 @@ export default function Footer() {
               className="flex items-center gap-2 focus:outline-none"
               aria-label="Go to top"
             >
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
-                <path
-                  d="M21 12L3 4l3.5 8L3 20l18-8z"
-                  fill="#0B0F0D"
-                  stroke="#0B0F0D"
-                  strokeWidth="1"
-                  strokeLinejoin="round"
-                />
-              </svg>
-              <span className="font-display text-xl font-bold">AwesomeAssam Tourism</span>
+              <img src="/assam-tourism-logo.png" alt="AwesomeAssam Tourism" className="h-20 w-auto" />
             </button>
             <p className="mt-4 max-w-xs text-sm font-bold leading-relaxed text-text-primary">
               Explore Assam and discover Northeast India: authentic culture,
