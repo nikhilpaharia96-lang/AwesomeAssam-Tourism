@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 
 export default function Preloader({
@@ -9,7 +9,6 @@ export default function Preloader({
   children: React.ReactNode;
 }) {
   const [visible, setVisible] = useState(true);
-  const videoRef = useRef<HTMLVideoElement>(null);
 
   useEffect(() => {
     document.body.style.overflow = visible ? "hidden" : "";
@@ -28,16 +27,8 @@ export default function Preloader({
       return;
     }
 
-    const failSafe = setTimeout(() => setVisible(false), 5000);
-
-    const video = videoRef.current;
-    const onEnded = () => setVisible(false);
-    video?.addEventListener("ended", onEnded);
-
-    return () => {
-      clearTimeout(failSafe);
-      video?.removeEventListener("ended", onEnded);
-    };
+    const timer = setTimeout(() => setVisible(false), 2500);
+    return () => clearTimeout(timer);
   }, []);
 
   return (
@@ -50,16 +41,14 @@ export default function Preloader({
             transition={{ duration: 0.6, ease: "easeInOut" }}
             className="fixed inset-0 z-[9999] flex items-center justify-center bg-bg-dark"
           >
-            <video
-              ref={videoRef}
-              autoPlay
-              muted
-              playsInline
-              className="h-auto w-[min(60vw,420px)] object-contain mix-blend-screen"
+            <motion.p
+              initial={{ opacity: 0, y: 16 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8, ease: "easeOut" }}
+              className="px-6 text-center font-display text-3xl font-bold text-white md:text-5xl"
             >
-              <source src="/preloader.webm" type="video/webm" />
-              <source src="/preloader.mp4" type="video/mp4" />
-            </video>
+              AwesomeAssam Tourism
+            </motion.p>
           </motion.div>
         )}
       </AnimatePresence>

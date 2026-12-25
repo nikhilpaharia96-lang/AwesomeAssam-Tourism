@@ -17,10 +17,22 @@ const spaceGrotesk = Space_Grotesk({
   weight: ["300", "400", "500", "600", "700"],
 });
 
+const title = "AwesomeAssam Tourism | Explore Assam & Northeast India";
+const description =
+  "Explore Assam with AwesomeAssam Tourism: authentic Assamese culture, wildlife, tea gardens, rivers, mountains and heritage across Northeast India.";
+
 export const metadata: Metadata = {
-  title: "Movade — Explore the World, One Journey at a Time",
-  description:
-    "Our travel agency offers personalized and hassle-free travel experiences, tailored to meet your unique preferences and needs.",
+  title,
+  description,
+  applicationName: "AwesomeAssam Tourism",
+  openGraph: {
+    title,
+    description,
+    siteName: "AwesomeAssam Tourism",
+    type: "website",
+    locale: "en_IN",
+  },
+  twitter: { card: "summary", title, description },
 };
 
 export default function RootLayout({

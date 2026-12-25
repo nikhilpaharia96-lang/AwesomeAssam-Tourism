@@ -81,8 +81,8 @@ export default function Hero() {
     return () => ctx.revert();
   }, []);
 
-  const headingLine1 = "Explore the World,";
-  const headingLine2 = "One Journey at a Time.";
+  const headingLine1 = "Explore Assam,";
+  const headingLine2 = "Discover the Northeast.";
 
   return (
     <section
@@ -131,8 +131,8 @@ export default function Hero() {
             ref={subRef}
             className="mt-3 max-w-[560px] text-sm leading-relaxed text-white/80 md:mt-4 md:text-base"
           >
-            Our travel agency offers personalized and hassle-free travel
-            experiences, tailored to meet your unique preferences and needs.
+            Authentic Assamese culture, wildlife, tea gardens, rivers, mountains
+            and heritage: memorable travel experiences with AwesomeAssam Tourism.
           </p>
         </div>
       </div>
